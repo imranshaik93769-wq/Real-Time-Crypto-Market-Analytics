@@ -15,7 +15,7 @@ To track live cryptocurrency prices, trading volume, and 24-hour market volatili
    - `vw_crypto_realtime_analytics`: Calculated a 5-tick moving average and 24-hour volatility percentage.
 3. **Visualize & Conclude (Power BI DirectQuery):** Connected Power BI directly to both SQL views in DirectQuery mode and built custom DAX measures for Total Market Cap, Total 24h Volume, Top Gainer Coin, and dynamic green/red `Avg 24h Change %` alerts alongside trend and volatility visuals.
 
-4. ![Live Cryptocurrency Market Tracker Dashboard](images/dashboard_preview.png)
+4. ![Live Cryptocurrency Market Tracker Dashboard](images/dashboard_preview.png.png)
 
 ## Project Files
 - `python/extraction.ipynb`: Live API ingestion script.
