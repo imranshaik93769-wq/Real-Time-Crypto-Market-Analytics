@@ -5,7 +5,7 @@ To track live cryptocurrency prices, trading volume, and 24-hour market volatili
 
 ## Tools & Technologies Used
 - Python (`requests`, `pyodbc`)
-- SQL Server (`CryptoDB`, T-SQL Views, Window Functions)
+- SQL Server (`CryptoDB`, SQL Views, Window Functions)
 - Power BI (DirectQuery, DAX Measures, Conditional Formatting)
 
 ## Workflow (Start to End)
